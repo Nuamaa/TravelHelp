@@ -1,0 +1,218 @@
+/* General Page Layout */
+.city-details {
+  padding: 2rem 5%;
+  background: #f9f9fb;
+}
+
+section {
+  margin: 2rem 0;
+  padding: 2rem;
+  border-radius: 12px;
+  background: #f3e8ff; /* light purple background */
+}
+
+h2 {
+  color: #4f46e5; /* purple accent */
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+p {
+  margin: 0.5rem 0;
+}
+
+/* Video Hero */
+.video-hero {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.video-hero video,
+.video-hero iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+}
+
+.video-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px 20px;
+  border-radius: 8px;
+}
+
+.video-overlay h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.video-overlay p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Weather */
+.weather-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.weather-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.weather-card h3 {
+  margin-bottom: 0.5rem;
+  color: #6a0dad;
+}
+
+/* Hotels */
+.simple-list {
+  list-style: none;
+  padding: 0;
+}
+
+.simple-list li {
+  margin: 0.5rem 0;
+}
+
+.simple-list a {
+  text-decoration: none;
+  color: #4f46e5;
+  font-weight: 500;
+}
+
+.simple-list a:hover {
+  text-decoration: underline;
+}
+
+/* News Grid */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.2rem;
+}
+
+.news-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.news-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 1rem;
+}
+
+.news-content a {
+  font-weight: bold;
+  color: #6a0dad;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.news-content a:hover {
+  color: #ff7f50;
+}
+
+/* AI Essentials */
+.desc {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Button style (AI) */
+.aibtn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #6a0dad, #ff7f50);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.aibtn:hover {
+  background: linear-gradient(135deg, #ff7f50, #6a0dad);
+  transform: scale(1.05);
+}
+
+.aibtn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* AI Essentials Markdown */
+.essentials-markdown {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  line-height: 1.6;
+}
+
+.essentials-markdown h3 {
+  color: #4f46e5;
+  margin-top: 1.2rem;
+}
+
+.essentials-markdown ul {
+  margin: 0.5rem 0 1rem 1.5rem;
+}
+
+.essentials-markdown li {
+  margin-bottom: 0.5rem;
+}
+
+.essentials-markdown strong {
+  color: #333;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #6a0dad;
+  color: white;
+  margin-top: 2rem;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .video-hero {
+    height: 40vh;
+  }
+
+  .video-overlay h1 {
+    font-size: 1.5rem;
+  }
+
+  .video-overlay p {
+    font-size: 0.9rem;
+  }
+}

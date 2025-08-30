@@ -1,0 +1,162 @@
+/* Main wrapper */
+.about-main {
+  background: #f3e8ff;
+  padding: 80px 40px 40px;
+  margin: 0px 50px;
+  min-height: 100vh;
+  text-align: center;
+  border-radius: 12px;
+}
+
+/* Hero */
+.about-main h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #4f46e5;
+  margin-bottom: 1rem;
+}
+
+.about-main .mission {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+.about-main .desc {
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #374151;
+}
+
+/* Why Choose Us */
+.why-us {
+  margin: 3rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  max-width: 700px;
+  text-align: left;
+}
+
+.why-us h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #4f46e5;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.why-us ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.why-us li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.8rem;
+  font-size: 1.05rem;
+  color: #374151;
+}
+
+.why-us .icon {
+  color: #6a0dad;
+  font-size: 1.2rem;
+}
+
+/* Contact Card */
+.contact-card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 420px;
+  margin: 3rem auto;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  border-left: 5px solid #e29e0b;
+  border-bottom: 5px solid #e29e0b;
+  text-align: left;
+}
+
+.contact-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  color: #111827;
+  text-align: center;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  flex-wrap: wrap;
+}
+
+.contact-item a,
+.contact-item span {
+  color: #374151;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  color: #6a0dad;
+}
+
+/* CTA */
+.cta {
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #d5c2e3;
+  border-radius: 12px;
+  max-width: 100%;
+  color: white;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Footer */
+footer {
+  background: rgba(0,0,0,0.8);
+  color: white;
+  padding: 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-main {
+    margin: 0 20px;
+    padding: 60px 20px;
+  }
+
+  .why-us {
+    padding: 1.5rem;
+  }
+
+  .contact-card {
+    margin: 2rem auto;
+  }
+
+  .cta {
+    padding: 1.5rem;
+  }
+
+  .about-main h1 {
+    font-size: 2rem;
+  }
+}
